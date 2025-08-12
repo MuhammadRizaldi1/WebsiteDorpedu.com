@@ -1,0 +1,36 @@
+.card-header {
+    background-color: #007bff; /* Blue background */
+    text-align: center;
+    font-size: 1.1em; /* Mengurangi ukuran font header */
+    padding: 10px;
+}
+
+.card-body {
+    font-size: 0.9em; /* Mengurangi ukuran font pada body card */
+    padding: 10px;
+}
+
+.card {
+    border: 1px solid #007bff; /* Border untuk mencocokkan warna header */
+    border-radius: 8px; /* Sudut melengkung */
+    margin-bottom: 15px; /* Mengurangi jarak antar card */
+}
+
+.card-body p {
+    margin-bottom: 8px; /* Mengurangi jarak antar paragraf */
+}
+
+h4 {
+    font-size: 1.2em; /* Ukuran font untuk judul lebih kecil */
+}
+
+@media (max-width: 768px) {
+    /* Responsif pada perangkat kecil */
+    .card-header {
+        font-size: 1em; /* Ukuran font header pada perangkat kecil */
+    }
+
+    .card-body {
+        font-size: 0.8em; /* Ukuran font body card pada perangkat kecil */
+    }
+}
